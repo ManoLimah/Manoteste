@@ -2477,38 +2477,32 @@ https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 
 #EXTINF:-1 tvg-id="SPORTTV 1" tvg-name="SPORTTV 1" tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="Canais | INTERNACIONAL",SportTV 1 HD
-
-
-#EXTINF:-1 tvg-id="SPORTTV 1" tvg-name="SPORTTV 1" tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="Canais | INTERNACIONAL",SportTV 1 FHD
-http://dns.explouddev.com:80/632270679/F823j7133R/111995
+https://stream.mgfiles.lat/stream/2cef9f60d9c97a9582d4360998c6da20/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="Canais | INTERNACIONAL",SportTV 2 HD
-
-
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="Canais | INTERNACIONAL",SportTV 2 FHD
-http://dns.explouddev.com:80/632270679/F823j7133R/111998
+https://stream.mgfiles.lat/stream/a13cc26b5e8915f7a575dafcd5c748d8/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="Canais | INTERNACIONAL",SportTV 3 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112000
+https://stream.mgfiles.lat/stream/7392f4794e1381d4eade7c17acd85296/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="Canais | INTERNACIONAL",SportTV 4 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112002
+https://stream.mgfiles.lat/stream/5e9178f5e2e2f44100e3a26e930e7412/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="Canais | INTERNACIONAL",SportTV 5 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112004
+https://stream.mgfiles.lat/stream/c827266bbd1c7e3b9a744961c3a2b2af/error.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2024/03/09/large/20240309021436743554_65.png" group-title="Canais | INTERNACIONAL",Eleven sports 1 HD
-http://94.130.32.19:8080/dazn1/index.m3u8
+https://stream.mgfiles.lat/stream/ea799373ee11f7c089b7e9df6333ab46/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2024/03/09/large/20240309021516356083_65.jpg" group-title="Canais | INTERNACIONAL",Eleven sports 2 HD
-http://94.130.32.19:8080/dazn2/index.m3u8
+https://stream.mgfiles.lat/stream/3a13a06d1e2e468bf88b7090db8dc0bb/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/TvV6DtG.png" group-title="Canais | INTERNACIONAL",Eleven sports 3 HD
-http://94.130.32.19:8080/dazn3/index.m3u8
+https://stream.mgfiles.lat/stream/e308d3ad776a2de3778d977ed8f97d64/error.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/P0QLHvF.png" group-title="Canais | INTERNACIONAL",Eleven sports 4 HD
-http://94.130.32.19:8080/dazn4/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://imgur.com/NQ3Zpxi.png" group-title="Canais | INTERNACIONAL",Eleven sports 5 HD
 
