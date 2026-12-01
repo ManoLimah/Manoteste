@@ -2442,6 +2442,12 @@ http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/SFD8CBh.png" group-title="Canais | INTERNACIONAL",TV Zimbo
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
 
+#EXTINF:-1  tvg-logo="https://imgur.com/m9XGDWw.png" group-title="Canais | INTERNACIONAL",KK TV
+https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/chunklist_w849474801_b1548000_sleng.m3u8
+
+#EXTINF:-1  tvg-logo="https://imgur.com/hf4UVo4.png" group-title="Canais | INTERNACIONAL",TV Muzangala
+https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/chunklist_w1882599805.m3u8
+
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Telesur.png" group-title="Canais | INTERNACIONAL",teleSUR
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8 
 
